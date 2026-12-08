@@ -14,7 +14,7 @@ ENTRY = ("07:00 UTC cron runs research.py. "
          "1) PULL: CoinGecko SOL price/vol, Helius webhooks + Solana RPC top100 transfers, Birdeye DEX volume, LunarCrush sentiment, Santiment social vol. "
          "2) SCORE tokens 0-100: price vs 7d median, volume z-score, holder growth, sentiment delta. "
          "3) SIGNAL if score>=70 AND z>=2 AND >=2 sources agree; ignore <2% moves, single-source spikes. "
-         "4) ALERT: Telegram urgent, 08:00 digest email; dedup token+signal in SQLite, 6h cooldown, max 3/day/token. "
+         "4) ALERT: Telegram urgent, 08:00 digest; dedup token+signal in SQLite, 6h cooldown, max 3/day/token. "
          "5) FAIL-SAFE: 429 -> backoff 60s x3, RPC fallback; stale feed flagged, never alert on stale data; 2 failed runs -> PagerDuty.")
 
 
